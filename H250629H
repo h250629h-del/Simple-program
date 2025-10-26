@@ -1,0 +1,29 @@
+# main.py
+# A simple Python program for GitHub demo
+
+def greet_user(name):
+    """Greets the user by name."""
+    print(f"Hello, {name}! Welcome to my first GitHub program.")
+
+def add_numbers(a, b):
+    """Adds two numbers and returns the sum."""
+    return a + b
+
+# Main program execution
+if __name__ == "__main__":
+    greet_user("Visitor")
+
+    num1 = 5
+    num2 = 3
+    result = add_numbers(num1, num2)
+    print(f"The sum of {num1} and {num2} is {result}")
+
+cd simple-program
+
+git init
+git add .
+git commit -m "Initial commit: simple Python program"
+
+git remote add origin https://github.com/<your-username>/simple-program.git
+git branch -M main
+git push -u origin main
